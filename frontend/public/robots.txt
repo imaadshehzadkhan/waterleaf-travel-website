@@ -1,0 +1,7 @@
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://waterleaftravel.com/sitemap.xml

@@ -1,0 +1,5 @@
+# Protect config and helper files from direct access
+<FilesMatch "^(config|config\.local|lib)\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

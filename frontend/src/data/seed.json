@@ -1,0 +1,845 @@
+{
+  "settings": {
+    "site_name": "WaterLeaf Travel Company",
+    "tagline": "Explore · Travel · Discover",
+    "hero_eyebrow": "Kashmir · Ladakh · The Himalayas",
+    "hero_title": "Where Every Journey Becomes a Story",
+    "hero_subtitle": "Handcrafted holidays across Kashmir and the Himalayas — houseboats on Dal Lake, snow at Gulmarg, meadows of Pahalgam and the high passes of Ladakh.",
+    "hero_video": "/videos/hero-valley.mp4",
+    "hero_poster": "/images/dal-houseboat.jpg",
+    "offer_title": "Winter Wonderland Offer",
+    "offer_text": "Book any Gulmarg snow package before 31 January and get a free Gondola Phase-1 ride plus a complimentary shikara sunset cruise.",
+    "offer_badge": "Save up to 20%",
+    "offer_link": "/packages/view/?slug=gulmarg-winter-snow-adventure",
+    "about_title": "Born in the Valley. Built for Travellers.",
+    "about_text": "WaterLeaf Travel Company was founded by people who grew up between the chinar trees and the still waters of Dal Lake. We know the shikara wallahs by name, the best hour to reach Betaab Valley, and which houseboat serves the finest kahwa. That local knowledge is what we put into every itinerary.",
+    "mission": "To show travellers the real Kashmir — safely, warmly and beautifully — while supporting the local families who make it special.",
+    "stat_travellers": "",
+    "stat_years": "",
+    "stat_rating": "",
+    "since_year": "",
+    "phone": "+91 70066 48325",
+    "whatsapp": "917006648325",
+    "email": "fhurra35@gmail.com",
+    "address": "",
+    "map_embed": "",
+    "hours": "Mon – Sun · 9:00 AM – 8:00 PM",
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "seo_home_title": "WaterLeaf Travel Company | Kashmir & Ladakh Tour Packages",
+    "seo_home_description": "Custom Kashmir and Ladakh holiday packages — Srinagar houseboats, Gulmarg snow, Pahalgam, Sonamarg and Leh. Local experts, honest prices, 24/7 support.",
+    "seo_about_title": "About WaterLeaf Travel Company | Local Kashmir Travel Experts",
+    "seo_about_description": "Meet the Srinagar-based team behind WaterLeaf Travel — local expertise, trusted stays and personalised Kashmir itineraries.",
+    "seo_packages_title": "Kashmir Tour Packages | Honeymoon, Family & Adventure | WaterLeaf",
+    "seo_packages_description": "Browse Kashmir and Ladakh tour packages with itineraries, inclusions and prices. Enquire instantly on WhatsApp.",
+    "seo_gallery_title": "Gallery & Traveller Reviews | WaterLeaf Travel Company",
+    "seo_gallery_description": "Photos from Kashmir and Ladakh trips and reviews from travellers who explored with WaterLeaf.",
+    "seo_contact_title": "Contact WaterLeaf Travel | Plan Your Kashmir Trip",
+    "seo_contact_description": "Call, WhatsApp or send an enquiry to plan your Kashmir or Ladakh holiday with WaterLeaf Travel Company."
+  },
+  "packages": [
+    {
+      "id": 1,
+      "title": "Kashmir Paradise Escape",
+      "slug": "kashmir-paradise-escape",
+      "destination": "Srinagar · Gulmarg · Pahalgam · Sonamarg",
+      "category": "Family",
+      "duration": "6 Nights / 7 Days",
+      "price": 24999,
+      "old_price": 29999,
+      "image": "/images/dal-houseboat.jpg",
+      "gallery": [
+        "/images/gulmarg-gondola.jpg",
+        "/images/pahalgam-valley.jpg",
+        "/images/sonamarg-peaks.jpg"
+      ],
+      "summary": "The complete Kashmir circuit — a night on a heritage houseboat, the Gulmarg gondola, Pahalgam's valleys and the glaciers of Sonamarg.",
+      "highlights": [
+        "Heritage houseboat stay on Dal Lake",
+        "Gulmarg Gondola ride",
+        "Betaab & Aru Valley excursion",
+        "Thajiwas Glacier at Sonamarg",
+        "Mughal Gardens tour"
+      ],
+      "inclusions": [
+        "6 nights accommodation",
+        "Daily breakfast & dinner",
+        "Private cab for all transfers",
+        "1-hour shikara ride",
+        "Airport pick-up & drop"
+      ],
+      "exclusions": [
+        "Flights / train tickets",
+        "Gondola & pony charges",
+        "Personal expenses"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrive in Srinagar",
+          "desc": "Pick-up from the airport, check in to a houseboat and enjoy a sunset shikara ride on Dal Lake."
+        },
+        {
+          "day": 2,
+          "title": "Srinagar to Gulmarg",
+          "desc": "Drive to the meadow of flowers, ride the Gondola and explore the slopes."
+        },
+        {
+          "day": 3,
+          "title": "Gulmarg to Pahalgam",
+          "desc": "Scenic drive via saffron fields of Pampore and the Avantipora ruins."
+        },
+        {
+          "day": 4,
+          "title": "Pahalgam Valleys",
+          "desc": "Visit Betaab Valley, Aru Valley and Chandanwari."
+        },
+        {
+          "day": 5,
+          "title": "Sonamarg Day Trip",
+          "desc": "The meadow of gold — pony ride to Thajiwas Glacier."
+        },
+        {
+          "day": 6,
+          "title": "Srinagar Sightseeing",
+          "desc": "Nishat, Shalimar and Chashme Shahi gardens plus the old city."
+        },
+        {
+          "day": 7,
+          "title": "Departure",
+          "desc": "Drop at Srinagar airport with memories for a lifetime."
+        }
+      ],
+      "is_featured": 1,
+      "is_seasonal": 0,
+      "status": "published",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "title": "Dal Lake Houseboat Romance",
+      "slug": "dal-lake-houseboat-romance",
+      "destination": "Srinagar · Gulmarg",
+      "category": "Honeymoon",
+      "duration": "4 Nights / 5 Days",
+      "price": 18499,
+      "old_price": 21999,
+      "image": "/images/dal-sunset.jpg",
+      "gallery": [
+        "/images/dal-shikara.jpg",
+        "/images/houseboats.jpg",
+        "/images/gulmarg-meadow.jpg"
+      ],
+      "summary": "A honeymoon built around Dal Lake — candle-lit houseboat dinners, flower-decked shikaras and a snowy day in Gulmarg.",
+      "highlights": [
+        "Luxury houseboat with lake view",
+        "Flower-decorated shikara ride",
+        "Candle-light dinner",
+        "Couple photoshoot in Kashmiri attire",
+        "Gulmarg day trip"
+      ],
+      "inclusions": [
+        "4 nights stay (2 houseboat + 2 hotel)",
+        "Breakfast & dinner",
+        "Honeymoon cake & decor",
+        "Private cab",
+        "Airport transfers"
+      ],
+      "exclusions": [
+        "Flights",
+        "Gondola tickets",
+        "Lunch"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Welcome to Srinagar",
+          "desc": "Houseboat check-in, flower-decked shikara ride and candle-light dinner."
+        },
+        {
+          "day": 2,
+          "title": "Mughal Gardens",
+          "desc": "Shalimar and Nishat Bagh, followed by Kashmiri attire photoshoot."
+        },
+        {
+          "day": 3,
+          "title": "Gulmarg",
+          "desc": "Full day at Gulmarg with the gondola and snow activities."
+        },
+        {
+          "day": 4,
+          "title": "Old City & Shopping",
+          "desc": "Pashmina and walnut-wood shopping, evening at leisure."
+        },
+        {
+          "day": 5,
+          "title": "Departure",
+          "desc": "Airport drop."
+        }
+      ],
+      "is_featured": 1,
+      "is_seasonal": 0,
+      "status": "published",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "title": "Gulmarg Winter Snow Adventure",
+      "slug": "gulmarg-winter-snow-adventure",
+      "destination": "Gulmarg · Srinagar",
+      "category": "Adventure",
+      "duration": "5 Nights / 6 Days",
+      "price": 27999,
+      "old_price": 34999,
+      "image": "/images/gulmarg-ski.jpg",
+      "gallery": [
+        "/images/gulmarg-snow.jpg",
+        "/images/gulmarg-cabin.jpg",
+        "/images/snow-horses.jpg"
+      ],
+      "summary": "Asia's favourite ski slopes — skiing lessons, snowboarding, sledging and the highest gondola in the region.",
+      "highlights": [
+        "3 nights in a Gulmarg ski lodge",
+        "Beginner ski lessons",
+        "Gondola Phase 1 & 2",
+        "Snowmobile ride",
+        "Bonfire evening"
+      ],
+      "inclusions": [
+        "5 nights accommodation",
+        "All meals in Gulmarg",
+        "Ski equipment for 2 days",
+        "Certified instructor",
+        "4x4 transfers"
+      ],
+      "exclusions": [
+        "Flights",
+        "Snowmobile charges",
+        "Travel insurance"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrive Srinagar",
+          "desc": "Airport pick-up and houseboat stay."
+        },
+        {
+          "day": 2,
+          "title": "Up to Gulmarg",
+          "desc": "Drive through snow-laden pines to the ski lodge."
+        },
+        {
+          "day": 3,
+          "title": "Ski School",
+          "desc": "Beginner lessons with certified instructors."
+        },
+        {
+          "day": 4,
+          "title": "Gondola to Apharwat",
+          "desc": "Ride to 13,000 ft and enjoy the views of Nanga Parbat."
+        },
+        {
+          "day": 5,
+          "title": "Back to Srinagar",
+          "desc": "Evening shopping in Lal Chowk."
+        },
+        {
+          "day": 6,
+          "title": "Departure",
+          "desc": "Airport drop."
+        }
+      ],
+      "is_featured": 1,
+      "is_seasonal": 1,
+      "status": "published",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "title": "Pahalgam Valley Retreat",
+      "slug": "pahalgam-valley-retreat",
+      "destination": "Pahalgam · Betaab · Aru",
+      "category": "Nature",
+      "duration": "3 Nights / 4 Days",
+      "price": 14999,
+      "old_price": null,
+      "image": "/images/pahalgam-valley.jpg",
+      "gallery": [
+        "/images/pahalgam-river.jpg",
+        "/images/pahalgam-sheep.jpg",
+        "/images/pahalgam-lake.jpg"
+      ],
+      "summary": "A slow, riverside escape in the Valley of Shepherds with pine forests, the Lidder river and meadow picnics.",
+      "highlights": [
+        "Riverside cottage stay",
+        "Betaab Valley picnic",
+        "Aru Valley pony trail",
+        "Trout fishing on Lidder",
+        "Baisaran meadows"
+      ],
+      "inclusions": [
+        "3 nights stay",
+        "Breakfast & dinner",
+        "Private cab",
+        "Picnic lunch on Day 2"
+      ],
+      "exclusions": [
+        "Pony rides",
+        "Union cab charges",
+        "Personal expenses"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Srinagar to Pahalgam",
+          "desc": "Drive past saffron fields to a riverside cottage."
+        },
+        {
+          "day": 2,
+          "title": "Betaab & Aru",
+          "desc": "Picnic at Betaab Valley and pony trail in Aru."
+        },
+        {
+          "day": 3,
+          "title": "Baisaran",
+          "desc": "The mini-Switzerland of Kashmir."
+        },
+        {
+          "day": 4,
+          "title": "Return",
+          "desc": "Drop at Srinagar."
+        }
+      ],
+      "is_featured": 1,
+      "is_seasonal": 0,
+      "status": "published",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "title": "Sonamarg Glacier Trail",
+      "slug": "sonamarg-glacier-trail",
+      "destination": "Sonamarg · Thajiwas",
+      "category": "Adventure",
+      "duration": "2 Nights / 3 Days",
+      "price": 11499,
+      "old_price": null,
+      "image": "/images/sonamarg-peaks.jpg",
+      "gallery": [
+        "/images/sonamarg-horses.jpg",
+        "/images/sonamarg-trail.jpg",
+        "/images/sonamarg-forest-river.jpg"
+      ],
+      "summary": "Short, sharp and spectacular — glacier walks, river rafting on the Sindh and camping under the stars.",
+      "highlights": [
+        "Thajiwas Glacier walk",
+        "Sindh river rafting",
+        "Alpine camping night",
+        "Zojila viewpoint"
+      ],
+      "inclusions": [
+        "1 night hotel + 1 night camp",
+        "All meals",
+        "Rafting session",
+        "Private cab"
+      ],
+      "exclusions": [
+        "Pony charges",
+        "Flights"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Srinagar to Sonamarg",
+          "desc": "Drive along the Sindh river, evening rafting."
+        },
+        {
+          "day": 2,
+          "title": "Glacier & Camp",
+          "desc": "Thajiwas glacier walk and bonfire camp night."
+        },
+        {
+          "day": 3,
+          "title": "Return",
+          "desc": "Zojila viewpoint and drive back."
+        }
+      ],
+      "is_featured": 0,
+      "is_seasonal": 0,
+      "status": "published",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "title": "Leh–Ladakh Highlands Expedition",
+      "slug": "leh-ladakh-highlands-expedition",
+      "destination": "Leh · Nubra · Pangong",
+      "category": "Adventure",
+      "duration": "7 Nights / 8 Days",
+      "price": 38999,
+      "old_price": 44999,
+      "image": "/images/ladakh-pangong.jpg",
+      "gallery": [
+        "/images/ladakh-bike.jpg",
+        "/images/leh-monastery.jpg",
+        "/images/ladakh-sangam.jpg"
+      ],
+      "summary": "The roof of the world — Khardung La, the dunes of Nubra, the impossible blues of Pangong and centuries-old monasteries.",
+      "highlights": [
+        "Khardung La pass",
+        "Nubra Valley double-hump camels",
+        "Pangong Lake camp",
+        "Thiksey & Hemis monasteries",
+        "Indus–Zanskar Sangam"
+      ],
+      "inclusions": [
+        "7 nights stay incl. 2 nights camp",
+        "Breakfast & dinner",
+        "Inner-line permits",
+        "Oxygen-equipped SUV"
+      ],
+      "exclusions": [
+        "Flights to Leh",
+        "Bike rental",
+        "Monastery entry fees"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrive Leh",
+          "desc": "Rest day to acclimatise."
+        },
+        {
+          "day": 2,
+          "title": "Leh Sightseeing",
+          "desc": "Shanti Stupa, Leh Palace and the Sangam."
+        },
+        {
+          "day": 3,
+          "title": "Nubra via Khardung La",
+          "desc": "Cross one of the highest motorable passes."
+        },
+        {
+          "day": 4,
+          "title": "Nubra Valley",
+          "desc": "Hunder dunes and Diskit monastery."
+        },
+        {
+          "day": 5,
+          "title": "Pangong Lake",
+          "desc": "Via Shyok, overnight lakeside camp."
+        },
+        {
+          "day": 6,
+          "title": "Back to Leh",
+          "desc": "Via Chang La pass."
+        },
+        {
+          "day": 7,
+          "title": "Monastery Trail",
+          "desc": "Thiksey, Hemis and Shey."
+        },
+        {
+          "day": 8,
+          "title": "Departure",
+          "desc": "Airport drop."
+        }
+      ],
+      "is_featured": 1,
+      "is_seasonal": 0,
+      "status": "published",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "title": "Tulip Festival Spring Special",
+      "slug": "tulip-festival-spring-special",
+      "destination": "Srinagar · Yusmarg · Doodhpathri",
+      "category": "Seasonal",
+      "duration": "4 Nights / 5 Days",
+      "price": 19999,
+      "old_price": 23999,
+      "image": "/images/kashmir-flowers.jpg",
+      "gallery": [
+        "/images/kashmir-meadow.jpg",
+        "/images/dal-shikara.jpg",
+        "/images/kashmir-horse.jpg"
+      ],
+      "summary": "Asia's largest tulip garden in full bloom, almond blossoms at Badamwari and the untouched meadows of Doodhpathri.",
+      "highlights": [
+        "Indira Gandhi Tulip Garden",
+        "Badamwari almond blossoms",
+        "Doodhpathri meadows",
+        "Yusmarg day trip"
+      ],
+      "inclusions": [
+        "4 nights stay",
+        "Breakfast & dinner",
+        "Garden entry tickets",
+        "Private cab"
+      ],
+      "exclusions": [
+        "Flights",
+        "Pony rides"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrive Srinagar",
+          "desc": "Houseboat check-in and shikara ride."
+        },
+        {
+          "day": 2,
+          "title": "Tulip Garden",
+          "desc": "Morning at the tulip garden, afternoon at Badamwari."
+        },
+        {
+          "day": 3,
+          "title": "Doodhpathri",
+          "desc": "Valley of milk — meadows and streams."
+        },
+        {
+          "day": 4,
+          "title": "Yusmarg",
+          "desc": "Pine forests and Nilnag lake."
+        },
+        {
+          "day": 5,
+          "title": "Departure",
+          "desc": "Airport drop."
+        }
+      ],
+      "is_featured": 0,
+      "is_seasonal": 1,
+      "status": "published",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "title": "Grand Kashmir Family Holiday",
+      "slug": "grand-kashmir-family-holiday",
+      "destination": "Srinagar · Gulmarg · Pahalgam · Sonamarg · Doodhpathri",
+      "category": "Family",
+      "duration": "8 Nights / 9 Days",
+      "price": 42999,
+      "old_price": 49999,
+      "image": "/images/gulmarg-meadow.jpg",
+      "gallery": [
+        "/images/floating-market.jpg",
+        "/images/pahalgam-snow-river.jpg",
+        "/images/kashmir-hiker.jpg"
+      ],
+      "summary": "Unhurried and complete — every great valley of Kashmir at a family-friendly pace, with kid-friendly stays.",
+      "highlights": [
+        "Floating vegetable market at dawn",
+        "All five major valleys",
+        "Family rooms throughout",
+        "Wazwan dinner experience"
+      ],
+      "inclusions": [
+        "8 nights stay",
+        "Breakfast & dinner",
+        "Innova Crysta for the trip",
+        "Shikara ride",
+        "Wazwan dinner"
+      ],
+      "exclusions": [
+        "Flights",
+        "Activity charges"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrive Srinagar",
+          "desc": "Houseboat stay."
+        },
+        {
+          "day": 2,
+          "title": "Floating Market & Gardens",
+          "desc": "Dawn shikara to the floating market, Mughal gardens."
+        },
+        {
+          "day": 3,
+          "title": "Gulmarg",
+          "desc": "Gondola and meadows."
+        },
+        {
+          "day": 4,
+          "title": "Gulmarg Leisure",
+          "desc": "Explore at your pace."
+        },
+        {
+          "day": 5,
+          "title": "Pahalgam",
+          "desc": "Drive via saffron fields."
+        },
+        {
+          "day": 6,
+          "title": "Pahalgam Valleys",
+          "desc": "Betaab, Aru, Chandanwari."
+        },
+        {
+          "day": 7,
+          "title": "Sonamarg",
+          "desc": "Thajiwas glacier."
+        },
+        {
+          "day": 8,
+          "title": "Doodhpathri",
+          "desc": "Day trip and Wazwan dinner."
+        },
+        {
+          "day": 9,
+          "title": "Departure",
+          "desc": "Airport drop."
+        }
+      ],
+      "is_featured": 0,
+      "is_seasonal": 0,
+      "status": "published",
+      "sort_order": 8
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "image": "/images/dal-houseboat.jpg",
+      "caption": "Houseboats on Dal Lake",
+      "category": "Srinagar"
+    },
+    {
+      "id": 2,
+      "image": "/images/gulmarg-gondola.jpg",
+      "caption": "Gulmarg Gondola",
+      "category": "Gulmarg"
+    },
+    {
+      "id": 3,
+      "image": "/images/pahalgam-river.jpg",
+      "caption": "Lidder river, Pahalgam",
+      "category": "Pahalgam"
+    },
+    {
+      "id": 4,
+      "image": "/images/ladakh-pangong.jpg",
+      "caption": "Pangong Tso",
+      "category": "Ladakh"
+    },
+    {
+      "id": 5,
+      "image": "/images/dal-shikara.jpg",
+      "caption": "Shikara ride",
+      "category": "Srinagar"
+    },
+    {
+      "id": 6,
+      "image": "/images/snow-horses.jpg",
+      "caption": "Pony trail in the snow",
+      "category": "Gulmarg"
+    },
+    {
+      "id": 7,
+      "image": "/images/sonamarg-horses.jpg",
+      "caption": "Meadows of Sonamarg",
+      "category": "Sonamarg"
+    },
+    {
+      "id": 8,
+      "image": "/images/leh-monastery.jpg",
+      "caption": "Monastery in Leh",
+      "category": "Ladakh"
+    },
+    {
+      "id": 9,
+      "image": "/images/floating-market.jpg",
+      "caption": "Floating market at dawn",
+      "category": "Srinagar"
+    },
+    {
+      "id": 10,
+      "image": "/images/kashmir-flowers.jpg",
+      "caption": "Spring wildflowers",
+      "category": "Kashmir"
+    },
+    {
+      "id": 11,
+      "image": "/images/gulmarg-cabin.jpg",
+      "caption": "Snow cabin, Gulmarg",
+      "category": "Gulmarg"
+    },
+    {
+      "id": 12,
+      "image": "/images/pahalgam-lake.jpg",
+      "caption": "Alpine lake near Pahalgam",
+      "category": "Pahalgam"
+    },
+    {
+      "id": 13,
+      "image": "/images/ladakh-bike.jpg",
+      "caption": "Riding the high passes",
+      "category": "Ladakh"
+    },
+    {
+      "id": 14,
+      "image": "/images/dal-sunset.jpg",
+      "caption": "Sunset on the lake",
+      "category": "Srinagar"
+    },
+    {
+      "id": 15,
+      "image": "/images/kashmir-hiker.jpg",
+      "caption": "Trekking the green slopes",
+      "category": "Kashmir"
+    },
+    {
+      "id": 16,
+      "image": "/images/sonamarg-trail.jpg",
+      "caption": "Trail to Thajiwas",
+      "category": "Sonamarg"
+    }
+  ],
+  "testimonials": [],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What is the best time to visit Kashmir?",
+      "answer": "Kashmir is beautiful all year. March–May brings tulips and blossoms, June–August is perfect for meadows and Ladakh, September–November has golden chinar autumn, and December–February is the snow season in Gulmarg."
+    },
+    {
+      "id": 2,
+      "question": "Is Kashmir safe for tourists?",
+      "answer": "Yes. Tourist areas like Srinagar, Gulmarg, Pahalgam and Sonamarg welcome lakhs of travellers every year. Our local team monitors conditions daily and stays in touch with you throughout the trip."
+    },
+    {
+      "id": 3,
+      "question": "Can I customise a package?",
+      "answer": "Absolutely. Every itinerary can be adjusted — dates, hotels, houseboat category, activities and pace. Send us an enquiry or WhatsApp and we will tailor it for you."
+    },
+    {
+      "id": 4,
+      "question": "Do prepaid SIM cards work in Kashmir?",
+      "answer": "Only postpaid connections from other states work in Jammu & Kashmir. We recommend carrying a postpaid SIM, or we can help arrange a local connection."
+    },
+    {
+      "id": 5,
+      "question": "How do I confirm my booking?",
+      "answer": "Once you finalise the itinerary, a 30% advance confirms the booking. The balance is payable on arrival. You will receive a confirmation voucher for every hotel and activity."
+    },
+    {
+      "id": 6,
+      "question": "Do you arrange airport pick-up?",
+      "answer": "Yes, all our packages include pick-up and drop from Srinagar airport or Jammu railway station in a private vehicle."
+    }
+  ],
+  "forms": [
+    {
+      "id": 1,
+      "slug": "contact",
+      "name": "Contact / Enquiry Form",
+      "confirmation_message": "Thank you! Our travel expert will call you within 2 hours.",
+      "notify_email": "",
+      "is_active": 1,
+      "fields": [
+        {
+          "name": "name",
+          "label": "Full Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone / WhatsApp",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": false
+        },
+        {
+          "name": "travel_date",
+          "label": "Travel Date",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "travellers",
+          "label": "No. of Travellers",
+          "type": "number",
+          "required": false
+        },
+        {
+          "name": "message",
+          "label": "Tell us about your trip",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "package-enquiry",
+      "name": "Package Enquiry Form",
+      "confirmation_message": "Thanks! We'll send you the best price for this package shortly.",
+      "notify_email": "",
+      "is_active": 1,
+      "fields": [
+        {
+          "name": "name",
+          "label": "Full Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone / WhatsApp",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": false
+        },
+        {
+          "name": "travel_date",
+          "label": "Travel Date",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "travellers",
+          "label": "Travellers",
+          "type": "number",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "quick-callback",
+      "name": "Quick Callback (Homepage campaign)",
+      "confirmation_message": "Got it! Expect a call from us very soon.",
+      "notify_email": "",
+      "is_active": 1,
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

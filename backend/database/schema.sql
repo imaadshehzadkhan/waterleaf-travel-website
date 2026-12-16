@@ -1,0 +1,165 @@
+-- WaterLeaf Travel Company — database schema
+-- Import this in Hostinger → phpMyAdmin, then import seed.sql.
+-- Compatible with MySQL 5.7+/8+ and MariaDB 10.3+.
+
+SET NAMES utf8mb4;
+SET FOREIGN_KEY_CHECKS = 0;
+
+DROP TABLE IF EXISTS admin_tokens, admins, interactions, followups, leads, contacts, forms, packages, settings, gallery, testimonials, faqs;
+
+CREATE TABLE admins (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  email VARCHAR(190) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE admin_tokens (
+  token CHAR(64) PRIMARY KEY,
+  admin_id INT UNSIGNED NOT NULL,
+  expires_at DATETIME NOT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX (admin_id),
+  CONSTRAINT fk_tok_admin FOREIGN KEY (admin_id) REFERENCES admins(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE packages (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(190) NOT NULL,
+  slug VARCHAR(190) NOT NULL UNIQUE,
+  destination VARCHAR(255) NOT NULL DEFAULT '',
+  category VARCHAR(60) NOT NULL DEFAULT '',
+  duration VARCHAR(60) NOT NULL DEFAULT '',
+  price INT UNSIGNED NOT NULL DEFAULT 0,
+  old_price INT UNSIGNED NULL,
+  image VARCHAR(255) NOT NULL DEFAULT '',
+  gallery LONGTEXT NULL,
+  summary TEXT NULL,
+  highlights LONGTEXT NULL,
+  inclusions LONGTEXT NULL,
+  exclusions LONGTEXT NULL,
+  itinerary LONGTEXT NULL,
+  is_featured TINYINT(1) NOT NULL DEFAULT 0,
+  is_seasonal TINYINT(1) NOT NULL DEFAULT 0,
+  status ENUM('published','draft') NOT NULL DEFAULT 'draft',
+  sort_order INT NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE forms (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  slug VARCHAR(80) NOT NULL UNIQUE,
+  name VARCHAR(160) NOT NULL,
+  fields LONGTEXT NOT NULL,
+  confirmation_message VARCHAR(500) NOT NULL DEFAULT 'Thank you! We will get back to you shortly.',
+  notify_email VARCHAR(190) NOT NULL DEFAULT '',
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE contacts (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(160) NOT NULL DEFAULT '',
+  email VARCHAR(190) NOT NULL DEFAULT '',
+  phone VARCHAR(40) NOT NULL DEFAULT '',
+  city VARCHAR(120) NOT NULL DEFAULT '',
+  interests VARCHAR(500) NOT NULL DEFAULT '',
+  notes TEXT NULL,
+  source VARCHAR(120) NOT NULL DEFAULT '',
+  status ENUM('enquirer','customer') NOT NULL DEFAULT 'enquirer',
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX (email), INDEX (phone)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE leads (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  contact_id INT UNSIGNED NULL,
+  form_id INT UNSIGNED NULL,
+  package_id INT UNSIGNED NULL,
+  name VARCHAR(160) NOT NULL DEFAULT '',
+  email VARCHAR(190) NOT NULL DEFAULT '',
+  phone VARCHAR(40) NOT NULL DEFAULT '',
+  travel_date VARCHAR(40) NOT NULL DEFAULT '',
+  travellers VARCHAR(20) NOT NULL DEFAULT '',
+  message TEXT NULL,
+  data LONGTEXT NULL,
+  source_page VARCHAR(255) NOT NULL DEFAULT '',
+  source_type VARCHAR(40) NOT NULL DEFAULT 'form',
+  utm_source VARCHAR(120) NOT NULL DEFAULT '',
+  utm_campaign VARCHAR(120) NOT NULL DEFAULT '',
+  stage ENUM('new','contacted','qualified','proposal','converted','lost') NOT NULL DEFAULT 'new',
+  notes TEXT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX (stage), INDEX (created_at), INDEX (contact_id),
+  CONSTRAINT fk_lead_contact FOREIGN KEY (contact_id) REFERENCES contacts(id) ON DELETE SET NULL,
+  CONSTRAINT fk_lead_form FOREIGN KEY (form_id) REFERENCES forms(id) ON DELETE SET NULL,
+  CONSTRAINT fk_lead_pkg FOREIGN KEY (package_id) REFERENCES packages(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE followups (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  contact_id INT UNSIGNED NOT NULL,
+  lead_id INT UNSIGNED NULL,
+  due_at DATETIME NOT NULL,
+  type VARCHAR(30) NOT NULL DEFAULT 'call',
+  note TEXT NULL,
+  status ENUM('pending','done') NOT NULL DEFAULT 'pending',
+  completed_at DATETIME NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX (due_at), INDEX (status),
+  CONSTRAINT fk_fu_contact FOREIGN KEY (contact_id) REFERENCES contacts(id) ON DELETE CASCADE,
+  CONSTRAINT fk_fu_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE interactions (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  contact_id INT UNSIGNED NOT NULL,
+  lead_id INT UNSIGNED NULL,
+  type VARCHAR(30) NOT NULL DEFAULT 'note',
+  note TEXT NULL,
+  created_by VARCHAR(120) NOT NULL DEFAULT '',
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX (contact_id),
+  CONSTRAINT fk_int_contact FOREIGN KEY (contact_id) REFERENCES contacts(id) ON DELETE CASCADE,
+  CONSTRAINT fk_int_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE settings (
+  skey VARCHAR(80) PRIMARY KEY,
+  svalue TEXT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE gallery (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  image VARCHAR(255) NOT NULL,
+  caption VARCHAR(255) NOT NULL DEFAULT '',
+  category VARCHAR(80) NOT NULL DEFAULT '',
+  sort_order INT NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE testimonials (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(160) NOT NULL,
+  location VARCHAR(120) NOT NULL DEFAULT '',
+  rating TINYINT UNSIGNED NOT NULL DEFAULT 5,
+  trip VARCHAR(190) NOT NULL DEFAULT '',
+  text TEXT NOT NULL,
+  image VARCHAR(255) NOT NULL DEFAULT '',
+  is_published TINYINT(1) NOT NULL DEFAULT 1,
+  sort_order INT NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE faqs (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  question VARCHAR(500) NOT NULL,
+  answer TEXT NOT NULL,
+  is_published TINYINT(1) NOT NULL DEFAULT 1,
+  sort_order INT NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+SET FOREIGN_KEY_CHECKS = 1;

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Ananya & Rohit Mehra",
+    "location": "Mumbai",
+    "rating": 5,
+    "trip": "Dal Lake Houseboat Romance",
+    "text": "Our honeymoon felt like a dream. The flower-decked shikara and the candle-lit dinner on the houseboat were beyond anything we imagined. WaterLeaf took care of every detail."
+  },
+  {
+    "id": 2,
+    "name": "The Sharma Family",
+    "location": "Delhi",
+    "rating": 5,
+    "trip": "Grand Kashmir Family Holiday",
+    "text": "Travelling with two kids and grandparents is never easy, but the team planned everything at the right pace. Our driver Bashir bhai became part of the family."
+  },
+  {
+    "id": 3,
+    "name": "Karthik Iyer",
+    "location": "Bengaluru",
+    "rating": 5,
+    "trip": "Gulmarg Winter Snow Adventure",
+    "text": "First time skiing and I was on the slopes by day two. The instructor was brilliant and the lodge was cosy. Best winter trip of my life."
+  },
+  {
+    "id": 4,
+    "name": "Fatima Sheikh",
+    "location": "Hyderabad",
+    "rating": 5,
+    "trip": "Leh–Ladakh Highlands Expedition",
+    "text": "Pangong at sunrise left me speechless. The oxygen-equipped SUV and acclimatisation day showed how much they care about safety."
+  },
+  {
+    "id": 5,
+    "name": "Priya Nair",
+    "location": "Kochi",
+    "rating": 4,
+    "trip": "Tulip Festival Spring Special",
+    "text": "We timed our visit perfectly for the tulips thanks to their advice. Lovely houseboat, great food and very responsive on WhatsApp."
+  }
+]
